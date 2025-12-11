@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(232, 238, 238);
+}
+
+.contanier {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-top: 20px;
+}
+.input-contanier{
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+    padding: 20px;
+
+}
+input{
+    border: none;
+    outline: none;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    font-size: 16px;
+}
+input[type="text"]{
+    width: 70%;
+}
+input[type="submit"]{
+ padding: 12px 24px;
+ background-color: #3da33d;
+    color: white;
+    cursor: pointer;
+    font-weight: 700;
+    border-radius: 6px;
+    margin-left: 8px;
+}
+input[type="submit"]:hover{
+    background-color: #2b842b;
+}
+ul{
+    width: 100%;
+    max-width: 450px;
+  
+}
+ul li{
+    list-style: none;
+    cursor: pointer;
+    border: 0.125px solid #a19f9f;
+    border-radius: 8px;
+    margin-block: 12px;
+    padding: 6px 12px;
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition:  background-color 0.3s ease-in-out;
+}
+ul li:hover{
+    background-color: #cbcaca;
+}
+ul li p{
+    flex-grow: 1;
+    padding: 2px;
+}
+
+.btn{
+    padding: 6px 12px;
+    background-color:none;
+    color: white;
+    cursor: pointer;
+    font-weight: 700;
+    border-radius: 6px;
+    margin-left: 8px;
+    border: none;
+    font-size: 16px;
+    outline: none;
+}
+.deletebtn{
+    background-color: red;
+}
+.editbtn{
+    background-color: #3da33d;
+}
